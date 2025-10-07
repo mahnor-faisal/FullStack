@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: #222; 
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.boxes {
+  display: flex;
+  flex-wrap: wrap; /* row mein jagah na ho to next line mein chala jaye */
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.box {
+  background-color: #007BFF; 
+  color: white;
+  text-align: center;
+  padding: 40px 0;
+  width: 250px;  
+  border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+  header {
+    background-color: #003366; 
+  }
+  .box {
+    background-color: #FF6600; 
+    width: 45%; /* 2 boxes per row approx */
+  }
+}
+
+@media (max-width: 480px) {
+  header {
+    background-color: #004d00; 
+  }
+  .box {
+    background-color: #FFD700; 
+    width: 100%; /* 1 box per row */
+  }
+}

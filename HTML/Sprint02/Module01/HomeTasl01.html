@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Multimedia Gallery</title>
+  </head>
+  <body>
+    <header>
+      <h1>Interactive Multimedia Gallery</h1>
+      <ul>
+        <li><a href="#Image Gallery">Images</a></li>
+        <li><a href="#Audio Player">Audio</a></li>
+        <li><a href="#Video Player">Vedio</a></li>
+        <li><a href="#External Content">External Content</a></li>
+      </ul>
+    </header>
+    <main>
+        <h1 id="Image Gallery">Image Gallery</h1>
+<ol>
+    <li><img src="/HTML/img/Nature.jpg" alt="Nature Image"></li>
+    <li><img src="/HTML/img/Nature2.jpg" alt="Nature Image"></li>
+    <li><img src="/HTML/img/Nature3.jpg" alt="Nature Image"></li>
+</ol>
+<h1 id="Audio Player">Audio Player</h1>
+<audio src="/HTML/img/audio.mp3" controls loop></audio>
+<h1 id="Video Player">Video Player</h1>
+<video width="600" height="400" src="/HTML/img/myvideo.mp4" controls></video><br>
+<video width="600" height="400" controls loop muted poster="/HTML/img/thumbnail.webp">
+  <source src="/HTML/img/video1.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
+<h1 id="External Content">External Content</h1>
+ <iframe
+      src="https://www.youtube.com/embed/lUN5w2ysLnY?si=jX369WEctbDrUKeF"
+      style="border: 2px solid red;"
+      title="YouTube video player"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    ></iframe>
+
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3403.8099123122!2d74.26565667588432!3d31.44689967424776!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3919017432b1835b%3A0xe396992a5b05891c!2sUniversity%20of%20Central%20Punjab!5e0!3m2!1sen!2s!4v1759599299690!5m2!1sen!2s"
+      style="border: 0"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+    ></iframe>
+    </main>
+
+    <footer>
+<p >&copy 2025 Interactive Multimedia Gallery</p>
+    </footer>
+  </body>
+</html>

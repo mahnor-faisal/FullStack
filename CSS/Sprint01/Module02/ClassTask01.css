@@ -1,0 +1,19 @@
+body {
+  background-color: gray;
+}
+#para1 {
+  color: green;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  border-bottom: 1px solid black;
+  padding: 10px;
+  margin: 10px;
+}
+#para2 {
+  width: 60%; /* limit width */
+  border: 2px dashed red; /* thickness, style, color */
+  padding: 10px; /* andar thoda space */
+  margin: 20px 0; /* upar-niche gap */
+  /* border-bottom: 1px solid black; */
+  padding: 20px;
+  margin: 20px;
+}

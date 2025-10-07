@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Budget Tracker</title>
+</head>
+<body>
+
+    <header>
+        <h1>Personal Budget Tracker</h1>
+        <button>Add Transaction</button>
+    </header>
+
+    <main>
+        <section>
+            <h2>Balance Summary</h2>
+            <p><strong>Current Balance:</strong> $1000.00</p>
+            <p>Total Income: <span style="color:green;">$0.00</span></p>
+            <p>Total Expenses: <span style="color:red;">$0.00</span></p>
+        </section>
+
+        <section>
+            <h2>Statistics</h2>
+            <p>Total Transactions: 0</p>
+            <p>Income Transactions: 0</p>
+            <p>Expense Transactions: 0</p>
+        </section>
+
+        <section>
+            <h2>Transactions</h2>
+
+            <label for="type-filter">Type:</label>
+            <select id="type-filter">
+                <option>All Types</option>
+            </select>
+
+            <label for="category-filter">Category:</label>
+            <select id="category-filter">
+                <option>All Categories</option>
+            </select>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Description</th>
+                        <th>Category</th>
+                        <th>Amount</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Mar 3, 2025</td>
+                        <td>Salary</td>
+                        <td>Salary</td>
+                        <td style="color:green;">+$4000.00</td>
+                        <td><button>Edit</button> <button>Delete</button></td>
+                    </tr>
+                    <tr>
+                        <td>Feb 2, 2025</td>
+                        <td>Education</td>
+                        <td>Education</td>
+                        <td style="color:green;">+$3000.00</td>
+                        <td><button>Edit</button> <button>Delete</button></td>
+                    </tr>
+                    <tr>
+                        <td>Jan 23, 2025</td>
+                        <td>Travel</td>
+                        <td>Travel</td>
+                        <td style="color:green;">+$2000.00</td>
+                        <td><button>Edit</button> <button>Delete</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Add Transaction</h2>
+
+            <form>
+                <button type="button">Cancel</button>
+
+                <p>
+                    <label>Type:</label><br>
+                    <input type="radio" name="type" value="income"> Income
+                    <input type="radio" name="type" value="expense"> Expense
+                </p>
+
+                <p>
+                    <label>Amount:</label><br>
+                    <input type="text" placeholder="$0.00">
+                </p>
+
+                <p>
+                    <label>Description:</label><br>
+                    <input type="text" placeholder="What was this for?">
+                </p>
+
+                <p>
+                    <label>Category:</label><br>
+                    <select>
+                        <option>Other</option>
+                        <option>Salary</option>
+                        <option>Education</option>
+                        <option>Travel</option>
+                        <option>Food</option>
+                        <option>Bills</option>
+                    </select>
+                </p>
+
+                <button type="submit">Add Transaction</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Tech Tips Blog</p>
+    </footer>
+
+</body>
+</html>

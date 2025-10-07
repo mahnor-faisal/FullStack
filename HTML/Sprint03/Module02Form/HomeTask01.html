@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Booking</title>
+    <style>
+      th,tr,td{
+        border: 1px solid black;
+      }
+    </style>
+  </head>
+  <body>
+    <head>
+      <h1>Welcome to Grand Hotel</h1>
+      <p>Experience luxury and confort like never before!</p>
+    </head>
+    <main>
+      <section>
+        <h2>About our Hotel</h2>
+        <p>
+          Grand Hotel is known for its world-class hospitality and comfortable
+          rooms.
+        </p>
+        <ul>
+          <li>24/7 Room Services</li>
+          <li>Free Wi-Fi</li>
+          <li>Swimming Pool & Gym</li>
+          <li>Luxury Dining</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Available Rooms</h2>
+        <details>
+          <table style="border: 1px solid black;border-collapse: collapse;">
+            <thead>
+              <tr>
+                <th>Room Type</th>
+                <th>Price per Night</th>
+                <th>Facilities</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Single Room</td>
+                <td>$ 100</td>
+                <td>1 Bed, Free Wi-Fi, TV</td>
+              </tr>
+              <tr>
+                <td>Double Room</td>
+                <td>$ 180</td>
+                <td>2 Bed, Free Wi-Fi, TV, Mini-Bar</td>
+              </tr>
+              <tr>
+                <td>Suite</td>
+                <td>$ 300</td>
+                <td>Luxury Bed, Living Area, Free Wi-Fi, TV, Jacuzzi</td>
+              </tr>
+            </tbody>
+          </table>
+        </details>
+      </section>
+
+      <section>
+        <h2>Book Your Stay</h2>
+        <form action="">
+          <label for="name">Full Name:</label>
+          <input type="text" placeholder="Enter your full name" /><br /><br />
+          <label for="email">Email:</label>
+          <input type="email" placeholder="Enter your email" /><br /><br />
+          <label for="chk-in-date">Check-in Date:</label>
+          <input type="date" name="chk-in" id="chk-In" /><br /><br />
+          <label for="chk-out-date">Check-out Date:</label>
+          <input type="date" name="chk-out" id="chk-Out" /><br /><br />
+          <label for="room-typ">Room Type:</label>
+          <select name="room-typ" id="Room-typ">
+            <option value="luxury">luxury</option>
+            <option value="Suite">Suite</option>
+            <option value="Single Room">Single Room</option></select
+          ><br /><br />
+          <label for="guests">Number of Guests:</label>
+          <input
+            type="number"
+            id="guests"
+            name="guests"
+            min="1"
+            max="10"
+            required
+          />
+          <br /><br />
+          <label for="request">Special Requests:</label><br />
+          <textarea
+            name="req"
+            id="Req"
+            placeholder="Any additional requests..."
+          ></textarea
+          ><br /><br />
+          <label for="payment">Payment Method:</label><br />
+          <input type="radio" name="py-ty" id="rad_btn" />
+          <label for="cre-car">Credit Card</label>
+          <input type="radio" name="pypl" id="PayPal" />
+          <label for="paypal">PayPal</label><br /><br />
+          <input type="radio" name="terms" id="cond" />
+          <label for="terms">I agree to the terms and conditions</label
+          ><br /><br />
+          <button>Book Now</button>
+          <button>Reset</button><br /><br />
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <span>2025 Grand Hotel|</span>
+      <a href="">Visit Our Website</a>
+    </footer>
+  </body>
+</html>
