@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astroship - Build Faster Websites</title>
+    <link rel="stylesheet" href="/FinalCssProj/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="/index.html" class="logo">
+                    <i class="fas fa-rocket"></i>
+                    <span>Astroship</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#">Features</a></li>
+                    <li><a href="/FinalCssProj/pricing.html">Pricing</a></li>
+                    <li><a href="/FinalCssProj/about.html">About</a></li>
+                    <li><a href="/FinalCssProj/blog.html">Blog</a></li>
+                    <li><a href="/FinalCssProj/">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="#" class="btn btn-outline">Login</a>
+                    <a href="#" class="btn btn-primary">Get Started</a>
+                </div>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="#">Features</a>
+                <a href="#">Pricing</a>
+                <a href="#">About</a>
+                <a href="#">Blog</a>
+                <a href="#">Contact</a>
+                <div class="mobile-actions">
+                    <a href="#" class="btn btn-outline">Login</a>
+                    <a href="#" class="btn btn-primary">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Marketing website done with Astro</h1>
+                <p>Astroship is a starter template for startups, marketing websites & landing pages. Built with Astro.build and TailwindCSS. You can quickly create any website with this starter.</p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary">Download for Free</a>
+                    <a href="#" class="btn btn-outline">GitHub Repo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Everything you need to start a website</h2>
+                <p>Astro comes batteries included. It takes the best parts of state-of-the-art tools and adds its own innovations.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-puzzle-piece"></i>
+                    </div>
+                    <h3>Bring Your Own Framework</h3>
+                    <p>Build your site using React, Svelte, Vue, Preact, web components, or just plain old HTML + JavaScript.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-plug"></i>
+                    </div>
+                    <h3>Broad Integration</h3>
+                    <p>Astro supports TypeScript, Scoped CSS, CSS Modules, Sass, Tailwind, Markdown, MDX, and any other npm packages.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-code"></i>
+                    </div>
+                    <h3>100% Static HTML, No JS</h3>
+                    <p>Astro renders your entire page to static HTML, removing all JavaScript from your final build by default.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>SEO Enabled</h3>
+                    <p>Automatic sitemaps, RSS feeds, pagination and collections take the pain out of SEO and syndication. It just works!</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3>On-Demand Components</h3>
+                    <p>Need some JS? Astro can automatically hydrate interactive components when they become visible on the page.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Community</h3>
+                    <p>Astro is an open source project powered by hundreds of contributors making thousands of individual contributions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Section -->
+    <section class="tech">
+        <div class="container">
+            <div class="section-title">
+                <h2>Works with your technologies</h2>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-item">
+                    <div class="tech-icon">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <h3>React</h3>
+                    <p>Build components with the popular React framework</p>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon">
+                        <i class="fab fa-vuejs"></i>
+                    </div>
+                    <h3>Vue</h3>
+                    <p>Use Vue components seamlessly in your Astro project</p>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon">
+                        <i class="fab fa-sass"></i>
+                    </div>
+                    <h3>Sass</h3>
+                    <p>Style your site with Sass for more powerful CSS</p>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon">
+                        <i class="fab fa-js-square"></i>
+                    </div>
+                    <h3>TypeScript</h3>
+                    <p>Add type safety to your project with TypeScript</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Build faster websites.</h2>
+            <p>Pull content from anywhere and serve it fast with Astro's next-gen island architecture.</p>
+            <a href="#" class="btn btn-light">Get Started</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+            <div class="footer-bottom">
+                <p>Copyright © 2028 Astroship. All rights reserved. Made by WebStemplates</p>
+            </div>
+    </footer>
+</body>
+</html>

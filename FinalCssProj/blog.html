@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astroship - Blog</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        }
+
+        :root {
+            --primary: #4F46E5;
+            --primary-dark: #4338CA;
+            --secondary: #10B981;
+            --dark: #1F2937;
+            --light: #F9FAFB;
+            --gray: #6B7280;
+            --border: #E5E7EB;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: white;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+        }
+
+        .logo i {
+            font-size: 28px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-actions {
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 1px solid var(--primary);
+            color: var(--primary);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+        }
+
+        /* Hero Section */
+        .blog-hero {
+            padding: 100px 0 80px;
+            text-align: center;
+            background-color: white;
+        }
+
+        .blog-hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            color: var(--dark);
+        }
+
+        .blog-hero p {
+            font-size: 20px;
+            color: var(--gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Blog Posts */
+        .blog-posts {
+            padding: 80px 0;
+            background-color: var(--light);
+        }
+
+        .divider {
+            height: 1px;
+            background-color: var(--border);
+            width: 100%;
+            margin: 60px 0;
+        }
+
+        .blog-post {
+            display: flex;
+            gap: 40px;
+            margin-bottom: 60px;
+            align-items: flex-start;
+        }
+
+        .post-image {
+            flex: 0 0 300px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .post-image img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .post-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .post-content {
+            flex: 1;
+        }
+
+        .post-category {
+            display: inline-block;
+            background-color: var(--primary);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .post-title {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: var(--dark);
+            line-height: 1.3;
+        }
+
+        .post-meta {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--gray);
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .post-author {
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .post-date {
+            color: var(--gray);
+        }
+
+        .post-excerpt {
+            color: var(--gray);
+            line-height: 1.7;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 50px 0 30px;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-logo {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footer-logo i {
+            font-size: 28px;
+        }
+
+        .footer-about {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .footer-about p {
+            color: #D1D5DB;
+            max-width: 350px;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .footer-column {
+            min-width: 150px;
+        }
+
+        .footer-column h3 {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column li {
+            margin-bottom: 10px;
+        }
+
+        .footer-column a {
+            color: #D1D5DB;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-column a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #374151;
+            color: #9CA3AF;
+            font-size: 14px;
+        }
+
+        /* Mobile Navigation */
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 24px;
+            color: var(--dark);
+            cursor: pointer;
+        }
+
+        .mobile-menu {
+            display: none;
+            position: absolute;
+            top: 80px;
+            left: 0;
+            width: 100%;
+            background-color: white;
+            padding: 20px;
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .mobile-menu.active {
+            display: flex;
+        }
+
+        /* Dropdown Styles */
+        .dropdown {
+            position: relative;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: white;
+            min-width: 200px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            border-radius: 6px;
+            padding: 10px 0;
+            z-index: 1;
+        }
+
+        .dropdown-content a {
+            display: block;
+            padding: 10px 20px;
+            color: var(--dark);
+            text-decoration: none;
+        }
+
+        .dropdown-content a:hover {
+            background-color: var(--light);
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        /* Media Queries */
+        @media (max-width: 768px) {
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-links, .nav-actions {
+                display: none;
+            }
+
+            .blog-hero h1 {
+                font-size: 36px;
+            }
+
+            .blog-hero p {
+                font-size: 18px;
+            }
+
+            .blog-post {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .post-image {
+                flex: 0 0 auto;
+                width: 100%;
+                max-width: 400px;
+                margin: 0 auto;
+            }
+
+            .post-title {
+                font-size: 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .blog-hero h1 {
+                font-size: 28px;
+            }
+
+            .post-category {
+                font-size: 12px;
+            }
+
+            .post-title {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-rocket"></i>
+                    <span>Astroship</span>
+                </a>
+                <ul class="nav-links">
+                    <li class="dropdown">
+                        <a href="#">Features <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#">Astro Integration</a>
+                            <a href="#">Custom Domains</a>
+                            <a href="#">Team Collaboration</a>
+                            <a href="#">Advanced Analytics</a>
+                        </div>
+                    </li>
+                    <li><a href="/FinalCssProj/pricing.html">Pricing</a></li>
+                    <li><a href="/FinalCssProj/about.html">About</a></li>
+                    <li><a href="/FinalCssProj/blog.html" class="active">Blog</a></li>
+                    <li><a href="/FinalCssProj/contact.html">Contact</a></li>
+                    <li><a href="#">Pro Version</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="#" class="btn btn-outline">Log in</a>
+                    <a href="#" class="btn btn-primary">Sign up</a>
+                </div>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="#">Features</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="about.html">About</a>
+                <a href="#" class="active">Blog</a>
+                <a href="#">Contact</a>
+                <a href="#">Pro Version</a>
+                <div class="mobile-actions">
+                    <a href="#" class="btn btn-outline">Log in</a>
+                    <a href="#" class="btn btn-primary">Sign up</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="blog-hero">
+        <div class="container">
+            <h1>Our Blog</h1>
+            <p>We write about building startups and thoughts going on our mind.</p>
+        </div>
+    </section>
+
+    <!-- Blog Posts -->
+    <section class="blog-posts">
+        <div class="container">
+            <!-- First Blog Post -->
+            <div class="blog-post">
+                <div class="post-image">
+                    <img src="/FinalCssProj/asserts/picture1.webp" alt="Data Structures & Algorithms">
+                </div>
+                <div class="post-content">
+                    <span class="post-category">COURSES</span>
+                    <h2 class="post-title">Introduction to the Essential Data Structures & Algorithms</h2>
+                    <div class="post-meta">
+                        <span class="post-author">Marcel Ziemann</span>
+                        <span class="post-date">• Wed Nov 08 2022</span>
+                    </div>
+                    <p class="post-excerpt">Learn the fundamental data structures and algorithms that every developer should know. This comprehensive guide covers everything from arrays and linked lists to sorting algorithms and graph theory.</p>
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Second Blog Post -->
+            <div class="blog-post">
+                <div class="post-image">
+                    <img src="/FinalCssProj/asserts/cs.jpg" alt="Full Stack Web Development">
+                </div>
+                <div class="post-content">
+                    <span class="post-category">TUTORIALS</span>
+                    <h2 class="post-title">The Complete Guide to Full Stack Web Development</h2>
+                    <div class="post-meta">
+                        <span class="post-author">Janezès Lynch</span>
+                        <span class="post-date">• Tue Nov 08 2022</span>
+                    </div>
+                    <p class="post-excerpt">Master both frontend and backend development with this complete guide. Learn modern frameworks, databases, deployment strategies, and best practices for building scalable web applications.</p>
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Third Blog Post -->
+            <div class="blog-post">
+                <div class="post-image">
+                    <img src="/FinalCssProj/asserts/frontend.jpg" alt="Frontend Master">
+                </div>
+                <div class="post-content">
+                    <span class="post-category">TUTORIALS</span>
+                    <h2 class="post-title">How to become a Frontend Master</h2>
+                    <div class="post-meta">
+                        <span class="post-author">Connor Lopez</span>
+                        <span class="post-date">• Mon Nov 07 2022</span>
+                    </div>
+                    <p class="post-excerpt">Discover the path to becoming a frontend expert. From HTML/CSS fundamentals to advanced JavaScript frameworks, this guide covers everything you need to master modern frontend development.</p>
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Fourth Blog Post -->
+            <div class="blog-post">
+                <div class="post-image">
+                    <img src="/FinalCssProj/asserts/laptop.jpg" alt="Typography Example">
+                </div>
+                <div class="post-content">
+                    <span class="post-category">TECHNOLOGY</span>
+                    <h2 class="post-title">Typography Example Post</h2>
+                    <div class="post-meta">
+                        <span class="post-author">Charles North</span>
+                        <span class="post-date">• Sat Nov 05 2022</span>
+                    </div>
+                    <p class="post-excerpt">Explore the art and science of typography in web design. Learn how to choose the right fonts, create hierarchy, and improve readability to enhance user experience and visual appeal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+            <div class="footer-bottom">
+                <p>Copyright © 2023 Astroship. All rights reserved. Made by Web3Templates</p>
+            </div>
+    </footer>
+
+</body>
+</html>
